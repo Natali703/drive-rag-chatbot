@@ -54,7 +54,7 @@ The test cell asks several questions and prints PASS or FAIL together with the s
 
 ## Demo
 
-Demo video: https://drive.google.com/drive/folders/19hcjPW4_frxgWNb81GMa6TxGXMByMr3t?usp=drive_link
+Demo video: https://drive.google.com/file/d/1fP4WhdkWXGWuS-L7AsJ8Ddi7QFeFBG-U/view?usp=sharing
 
 ## Author
 
